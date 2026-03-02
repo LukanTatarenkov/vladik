@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Світ ПК Ігор</title>
+
+    <style>
+        /* Базові змінні для кольорів (геймерська темна тема) */
+        :root {
+            --primary-color: #8a2be2; /* Фіолетовий */
+            --secondary-color: #00d2ff; /* Неоновий блакитний */
+            --bg-color: #0f0f16;
+            --text-color: #e0e0e0;
+            --card-bg: #1a1a24;
+        }
+
+        /* Загальні налаштування сторінки */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Шапка сайту */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #4b0082);
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: color 0.3s, text-shadow 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--secondary-color);
+            text-shadow: 0 0 8px var(--secondary-color);
+        }
+
+        /* Контейнер для контенту */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        /* Головний банер (Hero Section) */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(rgba(26, 26, 36, 0.9), rgba(26, 26, 36, 0.9)), url('https://via.placeholder.com/1200x400/2a2a35/ffffff?text=Gaming+Background') center/cover;
+            border-radius: 12px;
+            margin-bottom: 50px;
+            border: 1px solid #333;
+            box-shadow: 0 0 20px rgba(138, 43, 226, 0.1);
+        }
+
+        .hero h2 {
+            color: var(--secondary-color);
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Сітка для карток ігор */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        /* Картка гри */
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s;
+            border: 1px solid #2d2d3f;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0, 210, 255, 0.15);
+            border-color: var(--secondary-color);
+        }
+
+        .card h3 {
+            color: #ffffff;
+            margin-top: 0;
+            font-size: 1.5rem;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+        }
+
+        .card p {
+            flex-grow: 1;
+        }
+
+        /* Теги жанрів */
+        .tags {
+            margin-top: 15px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: rgba(0, 210, 255, 0.1);
+            color: var(--secondary-color);
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            border: 1px solid var(--secondary-color);
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+
+        /* Кнопка "Грати/Купити" */
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #9d4edd;
+            transform: scale(1.05);
+        }
+
+        /* Підвал сайту */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #08080c;
+            border-top: 1px solid #2d2d3f;
+            margin-top: auto;
+        }
+
+        footer p {
+            margin: 0;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Світ ПК Ігор</h1>
+        <nav>
+            <a href="#home">Головна</a>
+            <a href="#popular">Популярні ігри</a>
+            <a href="#genres">Жанри</a>
+            <a href="#about">Про нас</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="home" class="hero">
+            <h2>Твій портал у віртуальні світи</h2>
+            <p>Відкривайте для себе найсвіжіші релізи, класичні шедеври та популярні кіберспортивні дисципліни. ПК-геймінг — це свобода вибору, краща графіка та безмежні можливості.</p>
+        </section>
+
+        <h2 id="popular" style="text-align: center; margin-bottom: 30px; color: var(--secondary-color);">🔥 Популярні проекти</h2>
+
+        <section class="grid">
+            <div class="card">
+                <h3>Cyberpunk 2077</h3>
+                <p>Пориньте у похмуре майбутнє Найт-Сіті. Рольова гра у відкритому світі, де кожне ваше рішення впливає на долю міста та вашого персонажа Ві.</p>
+                <div class="tags">
+                    <span class="tag">RPG</span>
+                    <span class="tag">Відкритий світ</span>
+                    <span class="tag">Кіберпанк</span>
+                </div>
+                <a href="#" class="btn">Дізнатися більше</a>
+            </div>
+
+            <div class="card">
+                <h3>Counter-Strike 2</h3>
+                <p>Нова ера найпопулярнішого тактичного шутера у світі. Оновлена графіка, нова фізика диму та покращений тікрейт для ідеальних хедшотів.</p>
+                <div class="tags">
+                    <span class="tag">Шутер</span>
+                    <span class="tag">Кіберспорт</span>
+                    <span class="tag">Мультіплеєр</span>
+                </div>
+                <a href="#" class="btn">Дізнатися більше</a>
+            </div>
+
+            <div class="card">
+                <h3>Baldur's Gate 3</h3>
+                <p>Епічна рольова гра нового покоління від розробників Divinity: Original Sin 2. Збирайте загін і вирушайте у Забуті Королівства, де на вас чекає магія, зрада та неймовірні пригоди.</p>
+                <div class="tags">
+                    <span class="tag">cRPG</span>
+                    <span class="tag">Покрокова</span>
+                    <span class="tag">Фентезі</span>
+                </div>
+                <a href="#" class="btn">Дізнатися більше</a>
+            </div>
+
+            <div class="card">
+                <h3>Elden Ring</h3>
+                <p>Масштабна action-RPG від FromSoftware та Джорджа Р.Р. Мартіна. Досліджуйте Міжзем'я, перемагайте жахливих босів та станьте Володарем Елдена.</p>
+                <div class="tags">
+                    <span class="tag">Action-RPG</span>
+                    <span class="tag">Souls-like</span>
+                    <span class="tag">Темне фентезі</span>
+                </div>
+                <a href="#" class="btn">Дізнатися більше</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Світ ПК Ігор. Усі права захищено. Грайте з задоволенням!</p>
+    </footer>
+
+</body>
+</html>
